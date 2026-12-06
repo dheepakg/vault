@@ -135,7 +135,7 @@ title: Changelog
 - Changed - [Home / index](./index.md)
 - Added - [Quotes / Solution & Trade-offs](./Quotes/Solution%20%26%20Trade-offs.md)
 - Added - [templates / Quotes](./templates/Quotes.md)
-- Changed - [Home / Untitled](now-prepare-for%20the-token-rug-pull.md)
+- Changed - [Home / Untitled](./Untitled.md)
 
 ## 2026-07-18
 
