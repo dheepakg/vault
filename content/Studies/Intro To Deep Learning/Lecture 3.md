@@ -36,3 +36,8 @@ tags:
 6. Occlusion
 7. Intra-class variation
 
+## The Convolution Neural Network
+
+1. Convolution: Apply filters to generate feature maps
+2. Non-linearity: Often ReLU
+3. Pooling: Downsampling operation on each feature maps
