@@ -4,6 +4,10 @@ unlisted: true
 title: Changelog
 ---
 
+## 2026-12-20
+
+- Changed - [TIL / Token rug pull](./TIL/Token%20rug%20pull.md)
+
 ## 2026-12-06
 
 - Changed - [Intro To Deep Learning / Lecture 3](./Studies/Intro%20To%20Deep%20Learning/Lecture%203.md)
