@@ -6,6 +6,9 @@ title: Changelog
 
 ## 2026-12-20
 
+- Changed - [books / 10. predictably irrational](./books/10.%20predictably%20irrational.md)
+- Changed - [books / 16. Start With Why How Great Leaders Inspire - Simon Sinek](./books/16.%20Start%20With%20Why%20How%20Great%20Leaders%20Inspire%20-%20Simon%20Sinek.md)
+- Changed - [books / 19. The Unicorn Project a Novel About Digital Disruption, Developers, and Overthrowing the Ancient Powerful Order](./books/19.%20The%20Unicorn%20Project%20a%20Novel%20About%20Digital%20Disruption%2C%20Developers%2C%20and%20Overthrowing%20the%20Ancient%20Powerful%20Order.md)
 - Changed - [TIL / Token rug pull](./TIL/Token%20rug%20pull.md)
 
 ## 2026-12-06
@@ -21,10 +24,10 @@ title: Changelog
 - Added - [books / 13. The Science of Stock Market Investment - Practical Guide to Intelligent Investors](./books/13.%20The%20Science%20of%20Stock%20Market%20Investment%20-%20Practical%20Guide%20to%20Intelligent%20Investors.md)
 - Added - [books / 14. Steal Like an Artist! 10 Things Nobody Told You About Being Creative](./books/14.%20Steal%20Like%20an%20Artist%21%2010%20Things%20Nobody%20Told%20You%20About%20Being%20Creative.md)
 - Added - [books / 15. Make Something Wonderful - Steve Jobs](./books/15.%20Make%20Something%20Wonderful%20-%20Steve%20Jobs.md)
-- Added - [books / 16. Start With Why? How Great Leaders Inspire - Simon Sinek](./books/16.%20Start%20With%20Why%20How%20Great%20Leaders%20Inspire%20-%20Simon%20Sinek.md)
+- Added - [books / 16. Start With Why? How Great Leaders Inspire - Simon Sinek](./books/16.%20Start%20With%20Why%3F%20How%20Great%20Leaders%20Inspire%20-%20Simon%20Sinek.md)
 - Added - [books / 17. The Phoenix Project](./books/17.%20The%20Phoenix%20Project.md)
 - Added - [books / 18. Colorwise](./books/18.%20Colorwise.md)
-- Added - [books / 19. The Unicorn Project  a Novel About Digital Disruption, Developers, and Overthrowing the Ancient Powerful Order](./books/19.%20The%20Unicorn%20Project%20a%20Novel%20About%20Digital%20Disruption,%20Developers,%20and%20Overthrowing%20the%20Ancient%20Powerful%20Order.md)
+- Added - [books / 19. The Unicorn Project  a Novel About Digital Disruption, Developers, and Overthrowing the Ancient Powerful Order](./books/19.%20The%20Unicorn%20Project_%20a%20Novel%20About%20Digital%20Disruption%2C%20Developers%2C%20and%20Overthrowing%20the%20Ancient%20Powerful%20Order.md)
 - Added - [books / 20. How to Finish Everything You Start](./books/20.%20How%20to%20Finish%20Everything%20You%20Start.md)
 - Added - [books / 21. The Almanack of Naval Ravikant](./books/21.%20The%20Almanack%20of%20Naval%20Ravikant.md)
 - Added - [books / 22. The Rational Optimist](./books/22.%20The%20Rational%20Optimist.md)
@@ -38,7 +41,7 @@ title: Changelog
 ## 2026-09-07
 
 - Changed - [books / 1. The Psychology of Money](./books/1.%20The%20Psychology%20of%20Money.md)
-- Added - [books / 10-predictably-irrational](./books/10.%20predictably%20irrational.md)
+- Added - [books / 10-predictably-irrational](./books/10-predictably-irrational.md)
 - Changed - [books / 3. The Most Important Thing - Uncommon Sense for The Thoughtful Investor](./books/3.%20The%20Most%20Important%20Thing%20-%20Uncommon%20Sense%20for%20The%20Thoughtful%20Investor.md)
 - Changed - [books / 4. Why We Sleep Unlocking the Power of Sleep and Dreams](./books/4.%20Why%20We%20Sleep%20Unlocking%20the%20Power%20of%20Sleep%20and%20Dreams.md)
 - Changed - [books / 5. Factfulness Ten Reasons We're Wrong About The World - And Why Things Are Better Than You Think](./books/5.%20Factfulness%20Ten%20Reasons%20We%27re%20Wrong%20About%20The%20World%20-%20And%20Why%20Things%20Are%20Better%20Than%20You%20Think.md)
