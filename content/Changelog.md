@@ -9,6 +9,7 @@ title: Changelog
 - Changed - [books / 10. predictably irrational](./books/10.%20predictably%20irrational.md)
 - Changed - [books / 16. Start With Why How Great Leaders Inspire - Simon Sinek](./books/16.%20Start%20With%20Why%20How%20Great%20Leaders%20Inspire%20-%20Simon%20Sinek.md)
 - Changed - [books / 19. The Unicorn Project a Novel About Digital Disruption, Developers, and Overthrowing the Ancient Powerful Order](./books/19.%20The%20Unicorn%20Project%20a%20Novel%20About%20Digital%20Disruption%2C%20Developers%2C%20and%20Overthrowing%20the%20Ancient%20Powerful%20Order.md)
+- Changed - [books / 28. Warren Buffett And the Interpretation of Financial Statements](./books/28.%20Warren%20Buffett%20And%20the%20Interpretation%20of%20Financial%20Statements.md)
 - Changed - [TIL / Token rug pull](./TIL/Token%20rug%20pull.md)
 
 ## 2026-12-06
