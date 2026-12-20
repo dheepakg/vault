@@ -4,266 +4,266 @@
     "alias-redirects": {
       "source": "github:quartz-community/alias-redirects",
       "resolved": "https://github.com/quartz-community/alias-redirects.git",
-      "commit": "1456d255430356ceacd8edffad8cb71853b4c978",
-      "installedAt": "2026-08-15T13:14:58.706Z"
+      "commit": "b8e9652ef23ab640d1a44ada472352b97a0dc1aa",
+      "installedAt": "2026-12-20T07:28:35.598Z"
     },
     "article-title": {
       "source": "github:quartz-community/article-title",
       "resolved": "https://github.com/quartz-community/article-title.git",
-      "commit": "87499a64e8b9af69bfce23dd5985a33176b14b5e",
-      "installedAt": "2026-08-15T13:14:58.731Z"
+      "commit": "6af9e13a330193f713c781b1e0bad821aa8de4c3",
+      "installedAt": "2026-12-20T07:28:35.593Z"
     },
     "backlinks": {
       "source": "github:quartz-community/backlinks",
       "resolved": "https://github.com/quartz-community/backlinks.git",
-      "commit": "cb445dcc3f6969e4088bb0ff4254ba59071e4243",
-      "installedAt": "2026-08-15T13:14:58.701Z"
+      "commit": "57b7eb2974316d77648e32fbb84b93c44d25c153",
+      "installedAt": "2026-12-20T07:28:35.589Z"
     },
     "bases-page": {
       "source": "github:quartz-community/bases-page",
       "resolved": "https://github.com/quartz-community/bases-page.git",
-      "commit": "db114afd1005669b7440b8770603df767147e200",
-      "installedAt": "2026-08-15T13:14:58.757Z"
+      "commit": "3ae873ad70ab84624bce22ef43f24938ac2d65c7",
+      "installedAt": "2026-12-20T07:28:35.760Z"
     },
     "breadcrumbs": {
       "source": "github:quartz-community/breadcrumbs",
       "resolved": "https://github.com/quartz-community/breadcrumbs.git",
-      "commit": "4d283d8704fc7c6afb23e88524eda97316df889d",
-      "installedAt": "2026-08-15T13:14:59.994Z"
+      "commit": "4b078fc505018d1caeba0744660d7abda43aa926",
+      "installedAt": "2026-12-20T07:28:36.678Z"
     },
     "canvas-page": {
       "source": "github:quartz-community/canvas-page",
       "resolved": "https://github.com/quartz-community/canvas-page.git",
-      "commit": "65f53fbfc4c3864ace40adb0754d05b09b6ea46a",
-      "installedAt": "2026-08-15T13:15:00.071Z"
+      "commit": "3d366dacab6962f08fc46283c5bf2683d3d79cd6",
+      "installedAt": "2026-12-20T07:28:36.863Z"
     },
     "citations": {
       "source": "github:quartz-community/citations",
       "resolved": "https://github.com/quartz-community/citations.git",
-      "commit": "5db598448105ee791665ff3b5e4c35b285a85296",
-      "installedAt": "2026-08-15T13:15:00.077Z"
+      "commit": "305c46e0b7610b4714adf0b977faa3de09db868d",
+      "installedAt": "2026-12-20T07:28:36.647Z"
     },
     "cname": {
       "source": "github:quartz-community/cname",
       "resolved": "https://github.com/quartz-community/cname.git",
-      "commit": "2aa3904ff16f1fdbd7446a065e3a5edbca318093",
-      "installedAt": "2026-08-15T13:15:00.038Z"
+      "commit": "639a220db2556aa08a2a3159924883566001da65",
+      "installedAt": "2026-12-20T07:28:36.901Z"
     },
     "comments": {
       "source": "github:quartz-community/comments",
       "resolved": "https://github.com/quartz-community/comments.git",
-      "commit": "47bd29211301d08daa481727b2395d55c1207155",
-      "installedAt": "2026-08-15T13:15:01.382Z"
+      "commit": "3e5e6ca60c40eeb6c4f45645fbe5d0204ff15887",
+      "installedAt": "2026-12-20T07:28:37.869Z"
     },
     "content-index": {
       "source": "github:quartz-community/content-index",
       "resolved": "https://github.com/quartz-community/content-index.git",
-      "commit": "1342d1eacfdabbcefa2c6a26f8346945a9d9860f",
-      "installedAt": "2026-08-15T13:15:01.812Z"
+      "commit": "12638a495c3a696993e73e96ad0c1db5944d8413",
+      "installedAt": "2026-12-20T07:28:37.767Z"
     },
     "content-meta": {
       "source": "github:quartz-community/content-meta",
       "resolved": "https://github.com/quartz-community/content-meta.git",
-      "commit": "3066ef3eaf88c08c7e123d07cc3be8e07b2f4e10",
-      "installedAt": "2026-08-15T13:15:01.878Z"
+      "commit": "2613a810c80b879ef607b2747b9c2b58a36d26df",
+      "installedAt": "2026-12-20T07:28:37.972Z"
     },
     "content-page": {
       "source": "github:quartz-community/content-page",
       "resolved": "https://github.com/quartz-community/content-page.git",
-      "commit": "88903bf8ca884c3e66b993b2ccb455824eae7ef1",
-      "installedAt": "2026-08-15T13:15:01.383Z"
+      "commit": "d1f63afc6975dea245da154f97e50baee26c95bd",
+      "installedAt": "2026-12-20T07:28:37.993Z"
     },
     "crawl-links": {
       "source": "github:quartz-community/crawl-links",
       "resolved": "https://github.com/quartz-community/crawl-links.git",
-      "commit": "2673605b9d47a84cc1b0a4a119fe6dfd116b7762",
-      "installedAt": "2026-08-15T13:15:02.716Z"
+      "commit": "267a9450ea0f5f4dbc0809e005154bb609750734",
+      "installedAt": "2026-12-20T07:28:38.798Z"
     },
     "created-modified-date": {
       "source": "github:quartz-community/created-modified-date",
       "resolved": "https://github.com/quartz-community/created-modified-date.git",
-      "commit": "a47474990f34a3b1396cf8972c8b6bfe66e1452d",
-      "installedAt": "2026-08-15T13:15:03.102Z"
+      "commit": "beea43e8e44bdfba7992b9366ca1fbe1233aaa06",
+      "installedAt": "2026-12-20T07:28:39.058Z"
     },
     "darkmode": {
       "source": "github:quartz-community/darkmode",
       "resolved": "https://github.com/quartz-community/darkmode.git",
-      "commit": "eafbe135895ac2214d66b4ef5d1cd351e5570201",
-      "installedAt": "2026-08-15T13:15:03.138Z"
+      "commit": "e1e2d8ace9f9323cfa5d576f667a05210f74e3a1",
+      "installedAt": "2026-12-20T07:28:39.062Z"
     },
     "description": {
       "source": "github:quartz-community/description",
       "resolved": "https://github.com/quartz-community/description.git",
-      "commit": "ca7ac65ed60e94eae90ee8eec71160fd76ea6ae2",
-      "installedAt": "2026-08-15T13:15:03.040Z"
+      "commit": "e9e632676940b0ff34725792f86c3b9645d17234",
+      "installedAt": "2026-12-20T07:28:39.065Z"
     },
     "encrypted-pages": {
       "source": "github:quartz-community/encrypted-pages",
       "resolved": "https://github.com/quartz-community/encrypted-pages.git",
-      "commit": "6df57329de79a600f19bc1d22c347862baece0a0",
-      "installedAt": "2026-08-15T13:15:04.270Z"
+      "commit": "4580af90e6d4eb3e6dc3f8d1be83188f68a8f19b",
+      "installedAt": "2026-12-20T07:28:39.878Z"
     },
     "explicit-publish": {
       "source": "github:quartz-community/explicit-publish",
       "resolved": "https://github.com/quartz-community/explicit-publish.git",
-      "commit": "98c973b6da9c410eb8518430b6cef1a182c91ba6",
-      "installedAt": "2026-08-15T13:15:04.445Z"
+      "commit": "d9f039f716a46ac72980124ca3763d9308faf69f",
+      "installedAt": "2026-12-20T07:28:40.286Z"
     },
     "explorer": {
       "source": "github:quartz-community/explorer",
       "resolved": "https://github.com/quartz-community/explorer.git",
-      "commit": "06ea3d8e206f0edaab08556191adc75b2403e832",
-      "installedAt": "2026-08-15T13:15:04.382Z"
+      "commit": "5e678f56dbb875b13ec75143742b1747de3d572a",
+      "installedAt": "2026-12-20T07:28:40.284Z"
     },
     "favicon": {
       "source": "github:quartz-community/favicon",
       "resolved": "https://github.com/quartz-community/favicon.git",
-      "commit": "6d41af0e5073bd760787340b7892ec5f351c24c4",
-      "installedAt": "2026-08-15T13:15:04.263Z"
+      "commit": "47254e5583a15d77caf80a9d5e6e7050fd83a848",
+      "installedAt": "2026-12-20T07:28:40.281Z"
     },
     "folder-page": {
       "source": "github:quartz-community/folder-page",
       "resolved": "https://github.com/quartz-community/folder-page.git",
-      "commit": "213a8e98c4347aca9013c0dd5a15bc80a1dca604",
-      "installedAt": "2026-08-15T13:15:05.675Z"
+      "commit": "d09a33dfc1fb15df3b63cb75c596167bfbe76e47",
+      "installedAt": "2026-12-20T07:28:40.961Z"
     },
     "fonts": {
       "source": "github:quartz-community/fonts",
       "resolved": "https://github.com/quartz-community/fonts.git",
-      "commit": "d8b9a648af8fe07576f04e5c5671f21b97243237",
-      "installedAt": "2026-08-15T13:15:05.523Z"
+      "commit": "022ace703f1af5aceae07e13b0e1552d3af99ed5",
+      "installedAt": "2026-12-20T07:28:41.465Z"
     },
     "footer": {
       "source": "github:quartz-community/footer",
       "resolved": "https://github.com/quartz-community/footer.git",
-      "commit": "9551f6dba23e31d75fbc43a0f78ff2c7450176a0",
-      "installedAt": "2026-08-15T13:15:05.525Z"
+      "commit": "43e88f5636c4f99969bbdccb5f0a5b8e1240a3f2",
+      "installedAt": "2026-12-20T07:28:41.461Z"
     },
     "github-flavored-markdown": {
       "source": "github:quartz-community/github-flavored-markdown",
       "resolved": "https://github.com/quartz-community/github-flavored-markdown.git",
-      "commit": "287c709c12806dca76882ab8ab79567d57ede5b4",
-      "installedAt": "2026-08-15T13:15:05.555Z"
+      "commit": "f9e11002ce5cb38bd2713bacfed54d69d8a05f44",
+      "installedAt": "2026-12-20T07:28:41.464Z"
     },
     "graph": {
       "source": "github:quartz-community/graph",
       "resolved": "https://github.com/quartz-community/graph.git",
-      "commit": "411971434ab698c495dfc42870eb02d3bc539b3a",
-      "installedAt": "2026-08-15T13:15:06.891Z"
+      "commit": "c33591ef66882bff1b925ebbe1a77855756f5071",
+      "installedAt": "2026-12-20T07:28:42.108Z"
     },
     "hard-line-breaks": {
       "source": "github:quartz-community/hard-line-breaks",
       "resolved": "https://github.com/quartz-community/hard-line-breaks.git",
-      "commit": "530a519b224c8495d0adabc0ea038a62613a659e",
-      "installedAt": "2026-08-15T13:15:06.832Z"
+      "commit": "e7312d5c2540a62290d8bed0ce764a70722a6e11",
+      "installedAt": "2026-12-20T07:28:42.814Z"
     },
     "latex": {
       "source": "github:quartz-community/latex",
       "resolved": "https://github.com/quartz-community/latex.git",
-      "commit": "8770c862491349b5f874d3100a7e17eaf66c50fb",
-      "installedAt": "2026-08-15T13:15:06.882Z"
+      "commit": "c6424570815f7d56a54107aa683f3abf4b4ca8b5",
+      "installedAt": "2026-12-20T07:28:42.865Z"
     },
     "note-properties": {
       "source": "github:quartz-community/note-properties",
       "resolved": "https://github.com/quartz-community/note-properties.git",
-      "commit": "e68145b9f11b31d3168ed2755bd74f36a67dbed7",
-      "installedAt": "2026-08-15T13:15:06.887Z"
+      "commit": "702b6b316bb0f67d9d397a5a759271512d6d81a6",
+      "installedAt": "2026-12-20T07:28:43.009Z"
     },
     "obsidian-flavored-markdown": {
       "source": "github:quartz-community/obsidian-flavored-markdown",
       "resolved": "https://github.com/quartz-community/obsidian-flavored-markdown.git",
-      "commit": "dc9256d44b903d6188ef432626dd620090b88c3b",
-      "installedAt": "2026-08-15T13:15:08.228Z"
+      "commit": "5cfb34ac296122c814e11316083da4ce79a34dd0",
+      "installedAt": "2026-12-20T07:28:43.675Z"
     },
     "og-image": {
       "source": "github:quartz-community/og-image",
       "resolved": "https://github.com/quartz-community/og-image.git",
-      "commit": "e4363e3e3c15d6792c9c0f7f40dbabf018864de5",
-      "installedAt": "2026-08-15T13:15:08.222Z"
+      "commit": "6ee7f9d828445166f6bb64bbf496a751d3d107b8",
+      "installedAt": "2026-12-20T07:28:44.027Z"
     },
     "ox-hugo": {
       "source": "github:quartz-community/ox-hugo",
       "resolved": "https://github.com/quartz-community/ox-hugo.git",
-      "commit": "f0398d7e9a959818e8c3d729d0ca12c1253a5032",
-      "installedAt": "2026-08-15T13:15:08.330Z"
+      "commit": "d1c25ddedd6b2a729a0467bfff1045865798626d",
+      "installedAt": "2026-12-20T07:28:44.216Z"
     },
     "page-title": {
       "source": "github:quartz-community/page-title",
       "resolved": "https://github.com/quartz-community/page-title.git",
-      "commit": "a2e035fd9a99fc07197c6627bb21d08c57038fc6",
-      "installedAt": "2026-08-15T13:15:08.198Z"
+      "commit": "3d3ecfa237b2228c3a5284faf415f1ad21df3b8c",
+      "installedAt": "2026-12-20T07:28:44.212Z"
     },
     "reader-mode": {
       "source": "github:quartz-community/reader-mode",
       "resolved": "https://github.com/quartz-community/reader-mode.git",
-      "commit": "5612a68b969da1180853b5524873dabf0f897c34",
-      "installedAt": "2026-08-15T13:15:09.624Z"
+      "commit": "9a1c8da034c95bb59057f2413457f9c7ddd4617b",
+      "installedAt": "2026-12-20T07:28:44.754Z"
     },
     "recent-notes": {
       "source": "github:quartz-community/recent-notes",
       "resolved": "https://github.com/quartz-community/recent-notes.git",
-      "commit": "2c36e87f151431b7fb05a486705adfa790126622",
-      "installedAt": "2026-08-15T13:15:09.652Z"
+      "commit": "7e03a30038a611ca99b5c756c1fe28c612e52e3d",
+      "installedAt": "2026-12-20T07:28:45.031Z"
     },
     "remove-draft": {
       "source": "github:quartz-community/remove-draft",
       "resolved": "https://github.com/quartz-community/remove-draft.git",
-      "commit": "254b2d2465caba9356d196b07560ed2fec92f374",
-      "installedAt": "2026-08-15T13:15:09.579Z"
+      "commit": "91898b05f5d6c2ef9d846705b5abaedb29a747da",
+      "installedAt": "2026-12-20T07:28:45.286Z"
     },
     "roam": {
       "source": "github:quartz-community/roam",
       "resolved": "https://github.com/quartz-community/roam.git",
-      "commit": "ebfb11aafbb59010c5b11913dbca2bf1f170765e",
-      "installedAt": "2026-08-15T13:15:09.615Z"
+      "commit": "134ad0b7d0305fe6cdbac024f833f2b153e6dc80",
+      "installedAt": "2026-12-20T07:28:45.274Z"
     },
     "search": {
       "source": "github:quartz-community/search",
       "resolved": "https://github.com/quartz-community/search.git",
-      "commit": "1d9ba593230b997ee4cf0cc3c1ed4a30b571cee2",
-      "installedAt": "2026-08-15T13:15:10.886Z"
+      "commit": "71fc740c58a553754b823549725ba568fa1fa77a",
+      "installedAt": "2026-12-20T07:28:46.243Z"
     },
     "spacer": {
       "source": "github:quartz-community/spacer",
       "resolved": "https://github.com/quartz-community/spacer.git",
-      "commit": "d3a48d43eb577204fa7554fc8d75af73e97dbc49",
-      "installedAt": "2026-08-15T13:15:10.879Z"
+      "commit": "dd6487221dc6bf937d643231f49d90847baa3196",
+      "installedAt": "2026-12-20T07:28:46.111Z"
     },
     "stacked-pages": {
       "source": "github:quartz-community/stacked-pages",
       "resolved": "https://github.com/quartz-community/stacked-pages.git",
-      "commit": "50a21ed522b59ca067b6db02cfb040f576f093a3",
-      "installedAt": "2026-08-15T13:15:10.817Z"
+      "commit": "9c17603b3672796ebbbae79b407b8f8e08e5e6a2",
+      "installedAt": "2026-12-20T07:28:46.445Z"
     },
     "syntax-highlighting": {
       "source": "github:quartz-community/syntax-highlighting",
       "resolved": "https://github.com/quartz-community/syntax-highlighting.git",
-      "commit": "071bdbd9b164be42018456c53e86a245c977649c",
-      "installedAt": "2026-08-15T13:15:10.843Z"
+      "commit": "82ace46d0926f179aea88819301f48f2efac6b7e",
+      "installedAt": "2026-12-20T07:28:46.494Z"
     },
     "table-of-contents": {
       "source": "github:quartz-community/table-of-contents",
       "resolved": "https://github.com/quartz-community/table-of-contents.git",
-      "commit": "02c30261c64610fd0faaa3181263a91d3ff60b45",
-      "installedAt": "2026-08-15T13:15:12.177Z"
+      "commit": "42e9069debaec243398484a0f037f930052ccf2e",
+      "installedAt": "2026-12-20T07:28:47.812Z"
     },
     "tag-list": {
       "source": "github:quartz-community/tag-list",
       "resolved": "https://github.com/quartz-community/tag-list.git",
-      "commit": "4b67adfe21efa5fa2bcfc1436effaea0d0d775e4",
-      "installedAt": "2026-08-15T13:15:12.177Z"
+      "commit": "33d8227e5330c5c920cb6fef5a4caa849cd83742",
+      "installedAt": "2026-12-20T07:28:47.361Z"
     },
     "tag-page": {
       "source": "github:quartz-community/tag-page",
       "resolved": "https://github.com/quartz-community/tag-page.git",
-      "commit": "a651839686ed2bd7e58beb01709b9a682dc9add8",
-      "installedAt": "2026-08-15T13:15:12.152Z"
+      "commit": "47c9cc8d4984cb1ba6c50947c0fa1785f131c876",
+      "installedAt": "2026-12-20T07:28:47.831Z"
     },
     "unlisted-pages": {
       "source": "github:quartz-community/unlisted-pages",
       "resolved": "https://github.com/quartz-community/unlisted-pages.git",
-      "commit": "3a01e0cb208dd6ef3c7520963198cd2991c6742c",
-      "installedAt": "2026-08-15T13:15:12.157Z"
+      "commit": "35dae9b0c7ff7ad66534da67562af9a47ffb6d93",
+      "installedAt": "2026-12-20T07:28:47.797Z"
     }
   }
 }

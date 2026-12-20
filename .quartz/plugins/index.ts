@@ -17,7 +17,7 @@ export type { SyntaxHighlightingOptions } from "./syntax-highlighting"
 export type { TableOfContentsTransformerOptions, TocEntry } from "./table-of-contents"
 export { ArticleTitle } from "./article-title"
 export { Backlinks, BacklinksOptions } from "./backlinks"
-export { BasesEntry, BasesView, FilterNode, GroupBy, PropertyConfig, SortDirection, SummaryType, ViewRenderer, ViewRendererProps, ViewTypeRegistration, BasesBody, registerCustomViews, viewRegistry, compile, evaluate, evaluateFilter, resolvePropertyValue, BasesData, BasesPageOptions } from "./bases-page"
+export { BasesEntry, BasesView, FilterNode, GroupBy, PropertyConfig, SummaryType, ViewRenderer, ViewRendererProps, ViewTypeRegistration, BasesBody, registerCustomViews, viewRegistry, compile, evaluate, evaluateFilter, resolvePropertyValue, BasesData, BasesPageOptions } from "./bases-page"
 export { BreadcrumbOptions, Breadcrumbs } from "./breadcrumbs"
 export { CanvasBackgroundStyle, CanvasColor, CanvasData, CanvasEdge, CanvasEnd, CanvasFileNode, CanvasGroupNode, CanvasLinkNode, CanvasNode, CanvasSide, CanvasTextNode, CanvasBody, CanvasFrame, CanvasPageOptions } from "./canvas-page"
 export { Comments, CommentsOptions } from "./comments"
@@ -25,7 +25,7 @@ export { ContentMeta, ContentMetaOptions } from "./content-meta"
 export { ContentBody, ContentBodyOptions } from "./content-page"
 export { Darkmode } from "./darkmode"
 export { EncryptedPage, EncryptedPageComponentOptions, EncryptedContentIndexOptions, EncryptedPagesOptions, SHADOW_INDEX_VERSION, decrypt, encryptAesGcm } from "./encrypted-pages"
-export { Explorer, ExplorerOptions } from "./explorer"
+export { Explorer, ExplorerOptions, SortKey, SortOption, SortRule } from "./explorer"
 export { FolderPage, FolderPageOptions, FolderContent } from "./folder-page"
 export { FontFileEntry, FontSpecification, GoogleFontFile, ProcessedFontResult, QuartzFontRegistry, FontsEmitter, FontsOptions } from "./fonts"
 export { Footer, FooterOptions } from "./footer"
@@ -37,7 +37,7 @@ export { ReaderMode } from "./reader-mode"
 export { RecentNotes, RecentNotesOptions, filterListedPages, isFolderPageSlug, isTagPageSlug, resolveDefaultDateType, withResolvedDateType } from "./recent-notes"
 export { Search, SearchField, SearchOptions } from "./search"
 export { Spacer } from "./spacer"
-export { StackedPagesOptions, ExampleComponent, ExampleComponentOptions, StackedPages, StackedPagesComponentOptions, ExampleEmitterOptions, ExampleFilterOptions, ExampleTransformerOptions } from "./stacked-pages"
+export { StackedPages, StackedPagesComponentOptions, StackedPagesOptions } from "./stacked-pages"
 export { tokenClassifierTransformer } from "./syntax-highlighting"
 export { TableOfContents } from "./table-of-contents"
 export { TagList } from "./tag-list"
@@ -115,11 +115,6 @@ export const plugins: Record<string, Record<string, (...args: unknown[]) => void
   "roam": {
     RoamFlavoredMarkdown: (...args: unknown[]) => { componentRegistry.setOptionOverrides("roam", args[0] as Record<string, unknown>); },
   },
-  "stacked-pages": {
-    ExampleEmitter: (...args: unknown[]) => { componentRegistry.setOptionOverrides("stacked-pages", args[0] as Record<string, unknown>); },
-    ExampleFilter: (...args: unknown[]) => { componentRegistry.setOptionOverrides("stacked-pages", args[0] as Record<string, unknown>); },
-    ExampleTransformer: (...args: unknown[]) => { componentRegistry.setOptionOverrides("stacked-pages", args[0] as Record<string, unknown>); },
-  },
   "syntax-highlighting": {
     SyntaxHighlighting: (...args: unknown[]) => { componentRegistry.setOptionOverrides("syntax-highlighting", args[0] as Record<string, unknown>); },
   },
@@ -156,9 +151,6 @@ export const CustomOgImages = plugins["og-image"].CustomOgImages
 export const OxHugoFlavouredMarkdown = plugins["ox-hugo"].OxHugoFlavouredMarkdown
 export const RemoveDrafts = plugins["remove-draft"].RemoveDrafts
 export const RoamFlavoredMarkdown = plugins["roam"].RoamFlavoredMarkdown
-export const ExampleEmitter = plugins["stacked-pages"].ExampleEmitter
-export const ExampleFilter = plugins["stacked-pages"].ExampleFilter
-export const ExampleTransformer = plugins["stacked-pages"].ExampleTransformer
 export const SyntaxHighlighting = plugins["syntax-highlighting"].SyntaxHighlighting
 export const TableOfContentsTransformer = plugins["table-of-contents"].TableOfContentsTransformer
 export const UnlistedPages = plugins["unlisted-pages"].UnlistedPages
