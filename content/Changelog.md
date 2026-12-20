@@ -4,6 +4,11 @@ unlisted: true
 title: Changelog
 ---
 
+## 2026-12-06
+
+- Changed - [Intro To Deep Learning / Lecture 3](./Studies/Intro%20To%20Deep%20Learning/Lecture%203.md)
+- Added - [TIL / now-prepare-for the-token-rug-pull](./TIL/now-prepare-for%20the-token-rug-pull.md)
+
 ## 2026-09-20
 
 - Changed - [books / 10. predictably-irrational](./books/10.%20predictably-irrational.md)
