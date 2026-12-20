@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "til/index.md",
-                "mode": "source",
-                "source": false
+                "file": "books/28. Warren Buffett And the Interpretation of Financial Statements.md",
+                "mode": "preview",
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "28. Warren Buffett And the Interpretation of Financial Statements"
             }
           }
         ]
@@ -190,6 +190,12 @@
   },
   "active": "07b84bc6311870c1",
   "lastOpenFiles": [
+    "books/26. How to Learn Deep Learning and Thrive in the Digital Age.md",
+    "books/28. Warren Buffett And the Interpretation of Financial Statements.md",
+    "quotes/On internet.md",
+    "books/Untitled.md",
+    "books/1. The Psychology of Money.md",
+    "til/index.md",
     "books/10. predictably irrational.md",
     "books/19. The Unicorn Project a Novel About Digital Disruption, Developers, and Overthrowing the Ancient Powerful Order.md",
     "books/16. Start With Why How Great Leaders Inspire - Simon Sinek.md",
@@ -199,8 +205,6 @@
     "now-prepare-for the-token-rug-pull.png",
     "studies/Intro To Deep Learning/Lecture 3.md",
     "studies/Intro To Deep Learning/index.md",
-    "books/28. Warren Buffett And the Interpretation of Financial Statements.md",
-    "books/26. How to Learn Deep Learning and Thrive in the Digital Age.md",
     "books/25. Shareholder Yield.md",
     "books/images/28-wb-interpretations.jpeg",
     "books/images/26-meta-learning.png",
@@ -215,10 +219,6 @@
     "books/17. The Phoenix Project.md",
     "books/16. Start With Why? How Great Leaders Inspire - Simon Sinek.md",
     "books/Designing Data-Intensive Applications/index.md",
-    "books/27.md",
-    "books/15. Make Something Wonderful - Steve Jobs.md",
-    "books/14. Steal Like an Artist! 10 Things Nobody Told You About Being Creative.md",
-    "books/13. The Science of Stock Market Investment - Practical Guide to Intelligent Investors.md",
     "books/images/09-behavioral-investor.jpg",
     "books/images/27-design-data-intensive.jpeg",
     "books/images/25-shareholder-yield.jpg",
