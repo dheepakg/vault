@@ -1,5 +1,6 @@
 {
   "cssTheme": "Minimal",
   "accentColor": "#000000",
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "showRibbon": true
 }
